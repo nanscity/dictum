@@ -1,0 +1,20 @@
+# Modified by Nandu Krishnan, 2026-12-14, English localisation.
+# Rust build artifacts
+/target/
+/release/
+/dist/
+*.rs.bk
+*.rlib
+*.pdb
+
+# Temporary downloads
+/assets/models/*.tmp
+
+# OS / IDE / Agent local files
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.vscode/
+.idea/
+.agents/
