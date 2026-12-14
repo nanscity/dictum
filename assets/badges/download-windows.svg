@@ -1,5 +1,5 @@
 <!-- Modified by Nandu Krishnan, 2026-12-14, English localisation. -->
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="72" viewBox="0 0 320 72" role="img" aria-label="Download for Windows — dictor.exe (x64)">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="72" viewBox="0 0 320 72" role="img" aria-label="Download for Windows — dictum.exe (x64)">
   <defs>
     <linearGradient id="win-bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0EA5E9" />
@@ -28,7 +28,7 @@
 
   <!-- Text -->
   <text x="70" y="32" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="700">Download for Windows</text>
-  <text x="70" y="52" fill="#E0F2FE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">dictor.exe · Windows 10/11 x64</text>
+  <text x="70" y="52" fill="#E0F2FE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">dictum.exe · Windows 10/11 x64</text>
 
   <!-- Download arrow -->
   <g fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" transform="translate(284, 25)">

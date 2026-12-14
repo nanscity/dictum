@@ -10,16 +10,16 @@ This is an English-localised fork of [Dictor](https://github.com/sefga/dictor-ti
 [![Latest Release](https://img.shields.io/github/v/release/nanscity/dictum?label=Release&color=2563EB)](https://github.com/nanscity/dictum/releases/latest/download/dictum.exe)
 [![License: GPL-3.0-or-later](https://img.shields.io/badge/License-GPL--3.0--or--later-brightgreen.svg)](LICENSE)
 
-**Dictum** is a pure **Rust** desktop application for **Windows 10/11 x64** and **macOS (Apple Silicon)** that turns microphone speech into text in any window (ChatGPT, Obsidian, Codex, Telegram, editors, terminals) via a global hotkey and transcribes audio files **completely offline**—with no Python, Electron, FFmpeg, local servers, or GPU required (**0 GB VRAM**).
+**Dictum** is a pure **Rust** desktop application for **Windows 10/11 x64** that turns microphone speech into text in any window (ChatGPT, Obsidian, Codex, Telegram, editors, terminals) via a global hotkey and transcribes audio files **completely offline**—with no Python, Electron, FFmpeg, local servers, or GPU required (**0 GB VRAM**).
 
-Inside a single binary (~37 MiB: portable [dictum.exe](dist/dictum.exe) on Windows or native `Dictum.app` bundle on macOS) are embedded **[tinyasr](https://github.com/dkaraush/tinyasr) (`en-ru-uk`, Zipformer2)** weights with built-in punctuation and capitalization, plus **Silero VAD**.
+Inside a single binary (~37 MiB: portable [dictum.exe](https://github.com/nanscity/dictum/releases/latest/download/dictum.exe) on Windows) are embedded **[tinyasr](https://github.com/dkaraush/tinyasr) (`en-ru-uk`, Zipformer2)** weights with built-in punctuation and capitalization, plus **Silero VAD**.
 
 <p align="center">
   <a href="https://github.com/nanscity/dictum/releases/latest/download/dictum.exe"><img src="assets/badges/download-windows.svg" alt="Download for Windows — dictum.exe (x64)" height="68" /></a>
   <br />
   <sub>
     Latest release: <a href="https://github.com/nanscity/dictum/releases/latest"><img src="https://img.shields.io/github/v/release/nanscity/dictum?display_name=tag&amp;label=latest&amp;color=2563EB" alt="Latest release" valign="middle" /></a> ·
-    Windows in repo: <a href="dist/dictum.exe"><code>dist/dictum.exe</code></a> ·
+    Windows (portable): <a href="https://github.com/nanscity/dictum/releases/latest/download/dictum.exe"><code>dictum.exe</code></a> ·
     <a href="https://github.com/nanscity/dictum/releases/latest/download/SHA256SUMS.txt"><code>SHA256SUMS.txt</code></a>
   </sub>
 </p>
@@ -28,7 +28,7 @@ Inside a single binary (~37 MiB: portable [dictum.exe](dist/dictum.exe) on Windo
 
 ## Download & Run
 
-- **Windows 10/11 x64 (1-click):** [`dictum.exe` (GitHub Releases)](https://github.com/nanscity/dictum/releases/latest/download/dictum.exe) · repo mirror: [`dist/dictum.exe`](dist/dictum.exe)
+- **Windows 10/11 x64 (1-click):** [`dictum.exe` (GitHub Releases)](https://github.com/nanscity/dictum/releases/latest/download/dictum.exe)
 - **All release assets & checksums:** [GitHub Releases (`latest`)](https://github.com/nanscity/dictum/releases/latest) · [`SHA256SUMS.txt`](https://github.com/nanscity/dictum/releases/latest/download/SHA256SUMS.txt) *(includes `LICENSE`, `NOTICE`, `THIRD_PARTY_LICENSES.md`, and source code)*
 
 **Running after download:**
@@ -104,7 +104,7 @@ Output binary: `target\release\dictum.exe` *(if you need to re-fetch model weigh
 
 ### macOS (Apple Silicon)
 
-> Note: macOS binaries are not distributed in releases — you can compile it yourself from source below.
+> macOS Apple Silicon builds work if you compile it yourself on a Mac.
 
 Requires **Xcode Command Line Tools** and **Rust (`aarch64-apple-darwin`)**:
 
